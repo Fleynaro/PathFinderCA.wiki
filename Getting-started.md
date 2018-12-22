@@ -9,7 +9,7 @@ Set the world id to the path
 > **PF_SetWorld**(path, world);                                                        
 
 Set the start pos to the path
-**PF_SetStart**(path, Float:startX, Float:startY, Float:startZ);
+> **PF_SetStart**(path, Float:startX, Float:startY, Float:startZ);
 
 Set the final pos to the path
 > **PF_SetFinalAsPoint**(path, Float:endX, Float:endY, Float:endZ);
