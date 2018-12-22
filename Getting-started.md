@@ -1,6 +1,3 @@
-## Welcome to the PathFinderCA plugin wiki!
-Here some useful functions represented to start using this plugin
-
 ## How to use
 Init the plugin in your gamemode beginning
 > **PF_Init**(thread = 1); //set the amount of threads. For example, set to 2                                
