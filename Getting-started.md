@@ -6,7 +6,7 @@ Create a path. _For example, new path = PF_Create("BOT_OnPathFound", 1.2, 1200, 
 > **PF_Create**(callback[], Float: cellSize = 1.5, path_size = 2000, params[] = "", {Float,_}:...); //it returns path id
 
 Set the world id to the path
-> **PF_SetWorld**(path, world);
+> **PF_SetWorld**(path, world);                                                        
 
 Set the start pos to the path
 **PF_SetStart**(path, Float:startX, Float:startY, Float:startZ);
