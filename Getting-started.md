@@ -27,17 +27,17 @@ Your callback will be called when a route is found
 
 ## Example code
 > new	path = PF_Create("BOT_OnPathFound", 1.2, 3000, "iii", botid, value1, value2);
-> 	PF_SetStart(path, bx, by, bz);
-> 	PF_SetFinal(path, px, py, pz);
-> 	PF_Find(path); //start searching
+> 	PF_SetStart(path, bx, by, bz);                                                                             
+> 	PF_SetFinal(path, px, py, pz);                                                                             
+> 	PF_Find(path); //start searching                                                                             
 > 	
 > 	
 > 	
-> 	public BOT_OnPathFound(code, Float:nodesX[], Float:nodesY[], Float:nodesZ[], nodesSize, 	botid, value1, value2)
-> 	{
-> 		for ( new i; i < nodesSize; i ++ ) {
-> 			nodesZ[i] += 0.3;
-> 			Log("pos = %f,%f,%f", nodesX[i], nodesY[i], nodesZ[i]); //getting coords
-> 		}
-> 		return 1;
-> 	}
+> 	public BOT_OnPathFound(code, Float:nodesX[], Float:nodesY[], Float:nodesZ[], nodesSize, 	botid, value1, value2)                                                                             
+> 	{                                                                             
+>     for ( new i; i < nodesSize; i ++ ) {                                                                             
+> 			nodesZ[i] += 0.3;                                                                             
+> 			Log("pos = %f,%f,%f", nodesX[i], nodesY[i], nodesZ[i]); //getting coords                                                                             
+> 		}                                                                             
+> 		return 1;                                                                             
+> 	}                                                                             
